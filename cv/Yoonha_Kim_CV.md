@@ -2,7 +2,7 @@
 **Digital Marketing Manager | Social Media & Growth Specialist**
 
 Madrid, Spain · kimyh9911@gmail.com  
-[LinkedIn](#) · EU Residence Card (5-year) — Full work authorization in Spain
+[linkedin.com/in/yoonha-kim-649988280](https://www.linkedin.com/in/yoonha-kim-649988280/) · EU Residence Card (5-year) — Full work authorization in Spain
 
 ---
 
